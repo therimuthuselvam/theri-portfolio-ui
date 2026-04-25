@@ -1,0 +1,167 @@
+@media screen and (min-width: 320px) and (max-width: 480px) {
+  .app-container {
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .app-skill-langugae-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .app-profile-experience-education-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .profile-section {
+    /*
+  DEFAULTS
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  */
+    margin-top: 20px;
+  }
+
+  .skills-section {
+    margin-top: 20px;
+    width: 200px;
+  }
+
+  .language-section {
+    width: 200px;
+  }
+
+  .experience-section {
+    /* width: 550px; */
+  }
+
+  .education-section {
+    background-color: #4dabf7 !important;
+    /* width: 550px; */
+  }
+}
+
+@media screen and (min-width: 800px) {
+
+  /* Flexbox */
+  /* .app-container {
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .app-skill-langugae-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .app-profile-experience-education-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .profile-section { */
+  /*
+  DEFAULTS
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  */
+  /* margin-top: 20px;
+    background-color: #fff;
+    flex: 1;
+  }
+
+  .skills-section {
+    margin-top: 20px;
+    background-color: #fff;
+    width: 200px;
+  }
+
+  .language-section {
+    background-color: #fff;
+    width: 200px;
+  }
+
+  .experience-section {
+    background-color: #fff;
+    flex: 1;
+  }
+
+  .education-section {
+    background-color: #fff;
+    flex: 1;
+  } */
+
+  /* Grid 1 */
+  .resume-sections-container {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+  }
+
+  .resume-sections-skill-langugae-container {
+    justify-self: end;
+    display: grid;
+    gap: 20px;
+    align-content: start;
+  }
+
+  .resume-sections-profile-experience-education-container {
+    justify-self: start;
+    display: grid;
+    gap: 20px;
+  }
+
+  /* Grid 2 */
+  /* .app-container {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto auto;
+    gap: 20px;
+    justify-items: start;
+  }
+
+  .profile-section {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    align-self: start;
+    background-color: #fff;
+  }
+
+  .experience-section {
+    justify-self: start;
+    background-color: #fff;
+  }
+
+  .education-section {
+    grid-column: 2/3;
+    grid-row: 3/4;
+    justify-self: start;
+    background-color: #fff;
+  }
+
+  .skills-section {
+    justify-self: end;
+    background-color: #fff;
+  }
+
+  .language-section {
+    justify-self: end;
+    background-color: #fff;
+  } */
+}

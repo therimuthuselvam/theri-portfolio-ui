@@ -1,0 +1,54 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import url(https://fonts.googleapis.com/css?family=Bevan|Acme);
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f1f1f1 !important;
+  /* background-color: #4dabf7 !important; */
+
+}
+
+/* ##Device = Most of the Smartphones Mobiles (Portrait)
+##Screen = B/w 320px to 479px */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+  .common-section {
+    border-bottom: 1px solid;
+    border-radius: 15px;
+    background-color: #fff;
+  }
+
+  .heading {
+    font-size: 3vw;
+    font-family: "Acme";
+  }
+
+  .content {
+    line-height: 3vw;
+    font-size: 2.3vw;
+  }
+}
+
+@media screen and (min-width: 800px) {
+  .common-section {
+    border-bottom: 2px solid;
+    border-radius: 30px;
+    background-color: #fff;
+    box-shadow: 5px 20px 15px 0 rgba(0, 0, 0, 0.5);
+  }
+
+  .heading {
+    font-size: 20px;
+    font-family: "Acme";
+  }
+
+  .content {
+    font-size: 18px;
+    line-height: 18px;
+  }
+}

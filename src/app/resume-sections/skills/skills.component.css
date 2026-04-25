@@ -1,0 +1,22 @@
+@media screen and (max-width: 800px) {}
+
+
+@media screen and (min-width: 800px) {
+
+  .heading-position {
+    margin-top: 10px;
+    margin-left: 30px;
+  }
+
+  ul.skill-list {
+    margin-top: 10px;
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+
+  ul li {
+    font-size: 18px;
+    padding-bottom: 15px;
+    /* font-size: 30px; */
+  }
+}
