@@ -1,2 +1,21 @@
-<app-resume-sections></app-resume-sections>
+<header class="app-header">
+  <button
+    class="theme-toggle"
+    (click)="toggleTheme()"
+    [attr.aria-label]="
+      'Switch to ' +
+      ((theme$ | async) === 'light' ? 'dark' : 'light') +
+      ' theme'
+    "
+    title="Toggle theme"
+  >
+    <span *ngIf="(theme$ | async) === 'light'">🌙</span>
+    <span *ngIf="(theme$ | async) === 'dark'">☀️</span>
+  </button>
+</header>
+
+<main role="main">
+  <app-resume-sections></app-resume-sections>
+</main>
+
 <router-outlet></router-outlet>

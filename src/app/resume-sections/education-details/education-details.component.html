@@ -1,21 +1,23 @@
-<h2 class="heading heading-position">Education</h2>
+<section aria-labelledby="education-heading">
+  <h2 id="education-heading" class="heading heading-position">Education</h2>
 
-<div class="content content-position">
-  <p>
-    B.E. Mechanical Engineering<br />
-    Kamaraj College of Engineering and Technology, Madurai<br />
-    Jun 2015 - May 2019<br />
-  </p>
-
-  <p>
-    HSC<br />
-    Grace Matriculation Higher Secondary School, Madurai<br />
-    Jun 2014 - May 2015<br />
-  </p>
-
-  <p>
-    SSLC<br />
-    Grace Matriculation Higher Secondary School, Madurai<br />
-    Jun 2012 - May 2013<br />
-  </p>
-</div>
+  <div
+    class="content content-position"
+    *ngIf="education$ | async as educationList"
+  >
+    <article
+      *ngFor="let edu of educationList; trackBy: trackById"
+      class="education-item"
+    >
+      <h3 class="education-degree">{{ edu.degree }}</h3>
+      <p class="education-institution">
+        {{ edu.institution }}, {{ edu.location }}
+      </p>
+      <p class="education-dates">
+        <time [attr.datetime]="edu.startDate">{{ edu.startDate }}</time> -
+        <time [attr.datetime]="edu.endDate">{{ edu.endDate }}</time>
+      </p>
+      <p *ngIf="edu.grade" class="education-grade">Grade: {{ edu.grade }}</p>
+    </article>
+  </div>
+</section>

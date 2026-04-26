@@ -1,4 +1,13 @@
-<h2 class="heading heading-position">Known Languages</h2>
-<ul class="language-list">
-  <li *ngFor="let language of languages">{{ language }}</li>
-</ul>
+<section aria-labelledby="languages-heading">
+  <h2 id="languages-heading" class="heading heading-position">
+    Known Languages
+  </h2>
+  <ul class="language-list" role="list" *ngIf="languages$ | async as languages">
+    <li
+      *ngFor="let language of languages; trackBy: trackByIndex"
+      role="listitem"
+    >
+      {{ language }}
+    </li>
+  </ul>
+</section>

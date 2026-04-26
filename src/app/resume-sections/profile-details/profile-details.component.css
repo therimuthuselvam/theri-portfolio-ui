@@ -36,6 +36,61 @@
     line-height: 20px;
   }
 
+  .social-links {
+    display: flex;
+    gap: 10px;
+    margin-left: 30px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+  }
+
+  .social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    color: var(--text-color);
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+  }
+
+  .social-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  .social-link.linkedin:hover {
+    background-color: #0077b5;
+    color: white;
+    border-color: #0077b5;
+  }
+
+  .social-link.github:hover {
+    background-color: #333;
+    color: white;
+    border-color: #333;
+  }
+
+  .social-link.stackoverflow:hover {
+    background-color: #f48024;
+    color: white;
+    border-color: #f48024;
+  }
+
+  .social-link.leetcode:hover {
+    background-color: #ffa116;
+    color: white;
+    border-color: #ffa116;
+  }
+
+  .social-link svg {
+    width: 16px;
+    height: 16px;
+  }
+
   .image {
     /*
   DEFAULTS
@@ -100,6 +155,61 @@
     margin-bottom: 10px;
     margin-left: 30px;
     line-height: 20px;
+  }
+
+  .social-links {
+    display: flex;
+    gap: 15px;
+    margin-left: 30px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+
+  .social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    color: var(--text-color);
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+  }
+
+  .social-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  .social-link.linkedin:hover {
+    background-color: #0077b5;
+    color: white;
+    border-color: #0077b5;
+  }
+
+  .social-link.github:hover {
+    background-color: #333;
+    color: white;
+    border-color: #333;
+  }
+
+  .social-link.stackoverflow:hover {
+    background-color: #f48024;
+    color: white;
+    border-color: #f48024;
+  }
+
+  .social-link.leetcode:hover {
+    background-color: #ffa116;
+    color: white;
+    border-color: #ffa116;
+  }
+
+  .social-link svg {
+    width: 20px;
+    height: 20px;
   }
 
   .image {

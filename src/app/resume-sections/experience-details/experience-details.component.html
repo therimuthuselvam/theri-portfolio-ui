@@ -1,12 +1,33 @@
-<h2 class="heading heading-position">Work Experience</h2>
+<section aria-labelledby="experience-heading">
+  <h2 id="experience-heading" class="heading heading-position">
+    Work Experience
+  </h2>
 
-<div class="content content-position">
-  <p>
-    Cognizant, Coimbatore - Software Engineer<br />
-    Aug 2022 - Present<br />
-  </p>
-  <p>
-    Wipro Technologies, Chennai - Technical Consultant<br />
-    Jun 2019 - Aug 2022<br />
-  </p>
-</div>
+  <div
+    class="content content-position"
+    *ngIf="experience$ | async as experiences"
+  >
+    <article
+      *ngFor="let exp of experiences; trackBy: trackById"
+      class="experience-item"
+    >
+      <h3 class="experience-title">
+        <strong>{{ exp.company }}</strong
+        >, {{ exp.location }} - {{ exp.role }}
+      </h3>
+      <p class="experience-dates">
+        <time [attr.datetime]="exp.startDate">{{ exp.startDate }}</time> -
+        <time *ngIf="exp.endDate" [attr.datetime]="exp.endDate">{{
+          exp.endDate
+        }}</time>
+        <span *ngIf="!exp.endDate">Present</span>
+      </p>
+      <ul
+        *ngIf="exp.description && exp.description.length > 0"
+        class="experience-description"
+      >
+        <li *ngFor="let desc of exp.description">{{ desc }}</li>
+      </ul>
+    </article>
+  </div>
+</section>

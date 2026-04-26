@@ -1,6 +1,8 @@
-<div class="container">
-  <h2 class="heading heading-position">Skills</h2>
-  <ul class="skill-list">
-    <li *ngFor="let skill of skills">{{ skill }}</li>
+<section class="container" aria-labelledby="skills-heading">
+  <h2 id="skills-heading" class="heading heading-position">Skills</h2>
+  <ul class="skill-list" role="list" *ngIf="skills$ | async as skills">
+    <li *ngFor="let skill of skills; trackBy: trackByIndex" role="listitem">
+      {{ skill }}
+    </li>
   </ul>
-</div>
+</section>
